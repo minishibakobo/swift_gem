@@ -17,7 +17,7 @@ A walkthrough that builds a tiny gem whose `HelloSwift.perform("RUBY")` returns 
 Clone this repo, install dependencies, then generate the skeleton next to it:
 
 ```bash
-git clone https://github.com/bash0C7/swift_gem
+git clone https://github.com/minishibakobo/swift_gem
 cd swift_gem
 bundle install
 bundle exec rake "new[rb-hello-swift,../rb-hello-swift]"
