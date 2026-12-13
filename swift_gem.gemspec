@@ -10,12 +10,12 @@ Gem::Specification.new do |spec|
 
   spec.summary = "Helpers for compiling Swift Package Manager-backed Ruby native extensions on macOS"
   spec.description = "Provides mkmf and rake helpers to build Ruby C extensions whose implementation lives in Swift via SPM. Targets Apple platform frameworks (Vision, AVFoundation, NaturalLanguage, Speech, etc.) reachable from Swift."
-  spec.homepage = "https://github.com/bash0C7/swift_gem"
+  spec.homepage = "https://github.com/minishibakobo/swift_gem"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 4.0"
 
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "https://github.com/bash0C7/swift_gem"
+  spec.metadata["source_code_uri"] = "https://github.com/minishibakobo/swift_gem"
 
   gemspec = File.basename(__FILE__)
   spec.files = IO.popen(%w[git ls-files -z], chdir: __dir__, err: IO::NULL) do |ls|

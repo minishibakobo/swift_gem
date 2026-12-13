@@ -66,7 +66,7 @@ Adopts the `rb-skypemac` / `rb-appscript` convention: hyphenated gem name + a si
 
 ## Related projects
 
-- `~/dev/src/github.com/bash0C7/rb-vision-mac` — first consumer. The Apple Vision Ruby binding. Reference for scaffold-parity verification
+- `~/dev/src/github.com/minishibakobo/rb-vision-mac` — first consumer. The Apple Vision Ruby binding. Reference for scaffold-parity verification
 - For reference: `ruby-go-gem/go-gem-wrapper` (the Go-side predecessor), `jakeoeding/swift-gem-poc` (the Swift POC; structural template for this gem)
 
 ## Environment requirements
